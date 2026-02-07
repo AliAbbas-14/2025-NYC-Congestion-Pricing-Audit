@@ -1,0 +1,14 @@
+duckdb
+pandas
+requests
+streamlit
+pydeck
+plotly
+geopandas
+shapely
+fiona
+scipy
+openmeteo-requests
+requests-cache
+retry-requests
+numpy
